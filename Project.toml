@@ -1,0 +1,8 @@
+[deps]
+Guppy = "7a3e9c41-5b2d-4f86-9e14-2c8a71d0f6b3"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+QNexus = "c8e41b2a-9f3d-4c71-8e62-5d1a4b90e3f7"
+
+[sources]
+Guppy = {path = "../Guppy.jl"}
+QNexus = {path = "../QNexus.jl"}
